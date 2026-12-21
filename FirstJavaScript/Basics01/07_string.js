@@ -25,5 +25,15 @@ const anotherString = discordName.slice(-10, 4)
 // console.log(anotherString);
 
 const newStringOne ="      Vivek           "
-console.log(newStringOne);
-console.log(newStringOne.trim()); // trim removes the extra spaces between string
+// console.log(newStringOne);
+// console.log(newStringOne.trim()); // trim removes the extra spaces between string
+
+// Replace function - Used to replace some thing in the url or links or strings, or entire string
+const url ="https://www.github.com/vivek%20pathak581"
+// console.log(url.replace('%20', ''));
+
+//console.log(url.includes('vivek'));
+// Split is used to split the string on the basis of a parameter
+// can be used whith value, limit and only value can also be used
+const newStringTwo ="Vivek-Pathak-"
+console.log(newStringTwo.split('-'));
