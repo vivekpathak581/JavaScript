@@ -17,7 +17,7 @@ let user1={
 let user2=user1
 
 user2.email= "vivek581@gmail.com"
-
+// output of both the objects will be same because user 1 and user 2 are both on Stack memory and pointing towards a single block of heap memory (code). So, if any of the object changes the value in that block with their reference it will change the value for both objects ( because of dynamic allocation and management of heap memory) 
 console.log(user1);
 console.log(user2);
 
