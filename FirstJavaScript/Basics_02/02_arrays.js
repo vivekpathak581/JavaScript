@@ -36,4 +36,15 @@ console.log(Array.from({name: "vivek"})) //interesting
 let score1 = 100
 let score2 = 200
 let score3 = 300
-console.log(Array.of(score1, score2, score3));
+let total_score = Array.of(score1, score2, score3);
+// console.log(total_score);
+
+
+// ************map()*************************
+const myNums = [1, 2, 3, 4, 5];
+
+const newNums = myNums.map((num) => { //map () is used to transform an array elements i.e. example given below
+    return num * 10;
+});
+
+console.log(newNums);
