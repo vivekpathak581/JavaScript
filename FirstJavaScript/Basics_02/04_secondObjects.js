@@ -72,11 +72,10 @@ const users = [
 
 //Keys and Values:- 
 
-// console.log(Object.keys(redditUser)); // using the Object.keys(object_name) we get the output value as array and what is happening behind the scene is that we are putting all the object keys in an Array. 
-// console.log(Object.values(redditUser)); // this put all the object values in an Array
+console.log(Object.keys(redditUser)); // using the Object.keys(object_name) we get the output value as array and what is happening behind the scene is that we are putting all the object keys in an Array. 
+console.log(Object.values(redditUser)); // this put all the object values in an Array
 
-// console.log(Object.entries(redditUser)); // With this all the key values of an objects are converted in array and sub arrays
+console.log(Object.entries(redditUser)); // With this all the key values of an objects are converted in array and sub arrays
 
 //If we loop through an object to find or access some values so many time we may not get that value or it is not existing so in that case we may crash: 
-
 console.log(redditUser.hasOwnProperty('isLoggedIn'))
